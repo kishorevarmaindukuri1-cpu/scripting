@@ -1,0 +1,151 @@
+{
+  "generated_at": "2025-12-26T13:03:57.255662+00:00",
+  "summary": {
+    "total_resources": 16,
+    "service_counts": {
+      "ec2": 13,
+      "rds": 1,
+      "lambda": 1,
+      "ecs": 1
+    },
+    "region_counts": {
+      "us-east-1": 16
+    }
+  },
+  "resources": {
+    "arn:aws:ec2:us-east-1:339772066182:instance/i-076608e8d16844302": {
+      "resource_name": "BE",
+      "service": "ec2",
+      "tags": {
+        "Name": "BE"
+      },
+      "region": "us-east-1"
+    },
+    "arn:aws:rds:us-east-1:339772066182:db:database-1": {
+      "resource_name": "database-1",
+      "service": "rds",
+      "tags": {
+        "456": "dev"
+      },
+      "region": "us-east-1"
+    },
+    "arn:aws:ec2:us-east-1:339772066182:subnet/subnet-029f2eeb40b2eced4": {
+      "resource_name": "project-subnet-private2-us-east-1b",
+      "service": "ec2",
+      "tags": {
+        "Name": "project-subnet-private2-us-east-1b"
+      },
+      "region": "us-east-1"
+    },
+    "arn:aws:lambda:us-east-1:339772066182:function:custodian-cis-s3-block-public-access-event": {
+      "resource_name": "custodian-cis-s3-block-public-access-event",
+      "service": "lambda",
+      "tags": {
+        "custodian-info": "mode=cloudtrail:version=0.9.48"
+      },
+      "region": "us-east-1"
+    },
+    "arn:aws:ec2:us-east-1:339772066182:subnet/subnet-0b06d1b95827ef009": {
+      "resource_name": "project-subnet-public1-us-east-1a",
+      "service": "ec2",
+      "tags": {
+        "Name": "project-subnet-public1-us-east-1a"
+      },
+      "region": "us-east-1"
+    },
+    "arn:aws:ec2:us-east-1:339772066182:instance/i-031994ef4de0261b5": {
+      "resource_name": "nginx",
+      "service": "ec2",
+      "tags": {
+        "ComplianceControl": "CIS-EC2-SSM-Managed",
+        "ComplianceRemediation": "SSM-Management-Required",
+        "Name": "nginx"
+      },
+      "region": "us-east-1"
+    },
+    "arn:aws:ec2:us-east-1:339772066182:instance/i-0e722dac0e08a8075": {
+      "resource_name": "siva",
+      "service": "ec2",
+      "tags": {
+        "kishore": "prod",
+        "Name": "siva"
+      },
+      "region": "us-east-1"
+    },
+    "arn:aws:ec2:us-east-1:339772066182:route-table/rtb-045f265b6eb158646": {
+      "resource_name": "project-rtb-private2-us-east-1b",
+      "service": "ec2",
+      "tags": {
+        "Name": "project-rtb-private2-us-east-1b"
+      },
+      "region": "us-east-1"
+    },
+    "arn:aws:ec2:us-east-1:339772066182:subnet/subnet-01a496febbda62090": {
+      "resource_name": "project-subnet-private1-us-east-1a",
+      "service": "ec2",
+      "tags": {
+        "Name": "project-subnet-private1-us-east-1a"
+      },
+      "region": "us-east-1"
+    },
+    "arn:aws:ec2:us-east-1:339772066182:route-table/rtb-0dd61f1464e1f6e60": {
+      "resource_name": "project-rtb-public",
+      "service": "ec2",
+      "tags": {
+        "Name": "project-rtb-public"
+      },
+      "region": "us-east-1"
+    },
+    "arn:aws:ec2:us-east-1:339772066182:vpc/vpc-0272c78dce90ab20d": {
+      "resource_name": "project-vpc",
+      "service": "ec2",
+      "tags": {
+        "Name": "project-vpc"
+      },
+      "region": "us-east-1"
+    },
+    "arn:aws:ec2:us-east-1:339772066182:route-table/rtb-0e4b1a4714e7ed300": {
+      "resource_name": "project-rtb-private1-us-east-1a",
+      "service": "ec2",
+      "tags": {
+        "Name": "project-rtb-private1-us-east-1a"
+      },
+      "region": "us-east-1"
+    },
+    "arn:aws:ecs:us-east-1:339772066182:cluster/cluster-01": {
+      "resource_name": "cluster-01",
+      "service": "ecs",
+      "tags": {
+        "aws:cloudformation:stack-name": "Infra-ECS-Cluster-cluster-01-d136b998",
+        "aws:cloudformation:stack-id": "arn:aws:cloudformation:us-east-1:339772066182:stack/Infra-ECS-Cluster-cluster-01-d136b998/a4118310-c8f1-11f0-acbf-0affdf567dad",
+        "aws:cloudformation:logical-id": "ECSCluster"
+      },
+      "region": "us-east-1"
+    },
+    "arn:aws:ec2:us-east-1:339772066182:internet-gateway/igw-078392837251fdc15": {
+      "resource_name": "project-igw",
+      "service": "ec2",
+      "tags": {
+        "Name": "project-igw"
+      },
+      "region": "us-east-1"
+    },
+    "arn:aws:ec2:us-east-1:339772066182:subnet/subnet-0d0ea5201d4e2b787": {
+      "resource_name": "project-subnet-public2-us-east-1b",
+      "service": "ec2",
+      "tags": {
+        "Name": "project-subnet-public2-us-east-1b"
+      },
+      "region": "us-east-1"
+    },
+    "arn:aws:ec2:us-east-1:339772066182:instance/i-0c122ccdbde3ec663": {
+      "resource_name": "i-0c122ccdbde3ec663",
+      "service": "ec2",
+      "tags": {
+        "nvm": "prod",
+        "siva": "dev"
+      },
+      "region": "us-east-1"
+    }
+  }
+}

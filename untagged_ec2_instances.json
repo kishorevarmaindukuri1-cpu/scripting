@@ -1,0 +1,11 @@
+{
+  "generated_at": "2025-12-24T10:29:18.492948+00:00",
+  "service": "EC2",
+  "criteria": "Instances with NO tags",
+  "results": [
+    {
+      "instance_id": "i-020c5583fbfe0cfc7",
+      "state": "stopped"
+    }
+  ]
+}

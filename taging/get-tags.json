@@ -1,0 +1,677 @@
+{
+  "generated_at": "2025-12-26T13:11:30.042909+00:00",
+  "summary": {
+    "total_resources": 118,
+    "service_counts": {
+      "ec2": 49,
+      "logs": 8,
+      "elasticache": 2,
+      "iam": 23,
+      "elasticloadbalancing": 4,
+      "s3": 7,
+      "cloudformation": 6,
+      "ce": 2,
+      "rds": 4,
+      "lambda": 1,
+      "resource-explorer-2": 2,
+      "sns": 1,
+      "cloudtrail": 1,
+      "cloudwatch": 1,
+      "events": 2,
+      "ecr-public": 1,
+      "athena": 2,
+      "ecs": 1,
+      "ecr": 1
+    },
+    "region_counts": {
+      "global": 102,
+      "us-east-1": 16
+    }
+  },
+  "resources": {
+    "arn:aws:ec2:us-east-1:339772066182:security-group-rule/sgr-0e37f8d2a303df37b": {
+      "resource_name": "sgr-0e37f8d2a303df37b",
+      "service": "ec2",
+      "tags": {}
+    },
+    "arn:aws:ec2:us-east-1:339772066182:network-interface/eni-01b3aa49e536a220c": {
+      "resource_name": "eni-01b3aa49e536a220c",
+      "service": "ec2",
+      "tags": {}
+    },
+    "arn:aws:ec2:us-east-1:339772066182:security-group/sg-0b099e38abe40941b": {
+      "resource_name": "sg-0b099e38abe40941b",
+      "service": "ec2",
+      "tags": {}
+    },
+    "arn:aws:logs:us-east-1:339772066182:log-group:/aws/rds/instance/database-1/error": {
+      "resource_name": "error",
+      "service": "logs",
+      "tags": {}
+    },
+    "arn:aws:elasticache:us-east-1:339772066182:subnetgroup:test": {
+      "resource_name": "test",
+      "service": "elasticache",
+      "tags": {}
+    },
+    "arn:aws:elasticache:us-east-1:339772066182:user:default": {
+      "resource_name": "default",
+      "service": "elasticache",
+      "tags": {}
+    },
+    "arn:aws:iam::339772066182:instance-profile/SSMManagedInstanceProfile": {
+      "resource_name": "SSMManagedInstanceProfile",
+      "service": "iam",
+      "tags": {}
+    },
+    "arn:aws:logs:us-east-1:339772066182:log-group:/aws/cloudtrail/test": {
+      "resource_name": "test",
+      "service": "logs",
+      "tags": {}
+    },
+    "arn:aws:elasticloadbalancing:us-east-1:339772066182:targetgroup/target-01/78ffb60ea53717f3": {
+      "resource_name": "78ffb60ea53717f3",
+      "service": "elasticloadbalancing",
+      "tags": {}
+    },
+    "arn:aws:iam::339772066182:role/aws-service-role/trustedadvisor.amazonaws.com/AWSServiceRoleForTrustedAdvisor": {
+      "resource_name": "AWSServiceRoleForTrustedAdvisor",
+      "service": "iam",
+      "tags": {}
+    },
+    "arn:aws:s3:::aws-cloudtrail-logs-339772066182-aea903b4": {
+      "resource_name": "aws-cloudtrail-logs-339772066182-aea903b4",
+      "service": "s3",
+      "tags": {}
+    },
+    "arn:aws:ec2:us-east-1:339772066182:network-interface/eni-01e32f81c4976fde1": {
+      "resource_name": "eni-01e32f81c4976fde1",
+      "service": "ec2",
+      "tags": {}
+    },
+    "arn:aws:iam::339772066182:role/aws-service-role/support.amazonaws.com/AWSServiceRoleForSupport": {
+      "resource_name": "AWSServiceRoleForSupport",
+      "service": "iam",
+      "tags": {}
+    },
+    "arn:aws:ec2:us-east-1:339772066182:instance/i-076608e8d16844302": {
+      "resource_name": "BE",
+      "service": "ec2",
+      "tags": {
+        "Name": "BE"
+      },
+      "region": "us-east-1"
+    },
+    "arn:aws:iam::339772066182:role/shiva-XopsRole-S7DFOyIJ6JQo": {
+      "resource_name": "shiva-XopsRole-S7DFOyIJ6JQo",
+      "service": "iam",
+      "tags": {}
+    },
+    "arn:aws:ec2:us-east-1:339772066182:security-group-rule/sgr-0a7a4e5c6e39a424e": {
+      "resource_name": "sgr-0a7a4e5c6e39a424e",
+      "service": "ec2",
+      "tags": {}
+    },
+    "arn:aws:cloudformation:us-east-1:339772066182:stack/testing/d7b5d920-b0df-11f0-8a5f-0affcdb6e4dd": {
+      "resource_name": "d7b5d920-b0df-11f0-8a5f-0affcdb6e4dd",
+      "service": "cloudformation",
+      "tags": {}
+    },
+    "arn:aws:iam::339772066182:role/aws-service-role/resource-explorer-2.amazonaws.com/AWSServiceRoleForResourceExplorer": {
+      "resource_name": "AWSServiceRoleForResourceExplorer",
+      "service": "iam",
+      "tags": {}
+    },
+    "arn:aws:iam::339772066182:policy/shiva-XopsOrgManagementPolicy-LWHb6AiV3QT5": {
+      "resource_name": "shiva-XopsOrgManagementPolicy-LWHb6AiV3QT5",
+      "service": "iam",
+      "tags": {}
+    },
+    "arn:aws:iam::339772066182:role/aws-service-role/rds.amazonaws.com/AWSServiceRoleForRDS": {
+      "resource_name": "AWSServiceRoleForRDS",
+      "service": "iam",
+      "tags": {}
+    },
+    "arn:aws:ec2:us-east-1:339772066182:security-group-rule/sgr-07fa711074e9511e5": {
+      "resource_name": "sgr-07fa711074e9511e5",
+      "service": "ec2",
+      "tags": {}
+    },
+    "arn:aws:ec2:us-east-1:339772066182:security-group-rule/sgr-0c48ba4f7ceb699a4": {
+      "resource_name": "sgr-0c48ba4f7ceb699a4",
+      "service": "ec2",
+      "tags": {}
+    },
+    "arn:aws:iam::339772066182:role/SSMManagedInstanceRole": {
+      "resource_name": "SSMManagedInstanceRole",
+      "service": "iam",
+      "tags": {}
+    },
+    "arn:aws:logs:us-east-1:339772066182:log-group:CloudTrail/logs": {
+      "resource_name": "logs",
+      "service": "logs",
+      "tags": {}
+    },
+    "arn:aws:s3:::testing9908": {
+      "resource_name": "testing9908",
+      "service": "s3",
+      "tags": {}
+    },
+    "arn:aws:ce::339772066182:anomalysubscription/b489e7f5-980f-4ef6-9085-8624b0f6073f": {
+      "resource_name": "b489e7f5-980f-4ef6-9085-8624b0f6073f",
+      "service": "ce",
+      "tags": {}
+    },
+    "arn:aws:ec2:us-east-1:339772066182:security-group-rule/sgr-04cb62686036da815": {
+      "resource_name": "sgr-04cb62686036da815",
+      "service": "ec2",
+      "tags": {}
+    },
+    "arn:aws:rds:us-east-1:339772066182:db:database-1": {
+      "resource_name": "database-1",
+      "service": "rds",
+      "tags": {
+        "456": "dev"
+      },
+      "region": "us-east-1"
+    },
+    "arn:aws:logs:us-east-1:339772066182:log-group:/ecs/dem": {
+      "resource_name": "dem",
+      "service": "logs",
+      "tags": {}
+    },
+    "arn:aws:logs:us-east-1:339772066182:log-group:/aws/lambda/custodian-cis-s3-block-public-access-event": {
+      "resource_name": "custodian-cis-s3-block-public-access-event",
+      "service": "logs",
+      "tags": {}
+    },
+    "arn:aws:cloudformation:us-east-1:339772066182:stack/kishore/3561a7e0-cb50-11f0-94a8-0e35b009f875": {
+      "resource_name": "3561a7e0-cb50-11f0-94a8-0e35b009f875",
+      "service": "cloudformation",
+      "tags": {}
+    },
+    "arn:aws:ec2:us-east-1:339772066182:subnet/subnet-029f2eeb40b2eced4": {
+      "resource_name": "project-subnet-private2-us-east-1b",
+      "service": "ec2",
+      "tags": {
+        "Name": "project-subnet-private2-us-east-1b"
+      },
+      "region": "us-east-1"
+    },
+    "arn:aws:logs:us-east-1:339772066182:log-group:/ecs/task-01": {
+      "resource_name": "task-01",
+      "service": "logs",
+      "tags": {}
+    },
+    "arn:aws:lambda:us-east-1:339772066182:function:custodian-cis-s3-block-public-access-event": {
+      "resource_name": "custodian-cis-s3-block-public-access-event",
+      "service": "lambda",
+      "tags": {
+        "custodian-info": "mode=cloudtrail:version=0.9.48"
+      },
+      "region": "us-east-1"
+    },
+    "arn:aws:resource-explorer-2:us-east-1:339772066182:index/5d05996e-319f-4d4d-a506-71ccf684d640": {
+      "resource_name": "5d05996e-319f-4d4d-a506-71ccf684d640",
+      "service": "resource-explorer-2",
+      "tags": {}
+    },
+    "arn:aws:iam::339772066182:policy/custodian-deploy-policy": {
+      "resource_name": "custodian-deploy-policy",
+      "service": "iam",
+      "tags": {}
+    },
+    "arn:aws:ce::339772066182:anomalymonitor/2507c41b-7d5e-402b-997d-1f527f6ef62e": {
+      "resource_name": "2507c41b-7d5e-402b-997d-1f527f6ef62e",
+      "service": "ce",
+      "tags": {}
+    },
+    "arn:aws:s3:::gvsgay": {
+      "resource_name": "gvsgay",
+      "service": "s3",
+      "tags": {}
+    },
+    "arn:aws:ec2:us-east-1:339772066182:security-group-rule/sgr-04c4ef1f52ceee0f5": {
+      "resource_name": "sgr-04c4ef1f52ceee0f5",
+      "service": "ec2",
+      "tags": {}
+    },
+    "arn:aws:s3:::test-event-working-123456": {
+      "resource_name": "test-event-working-123456",
+      "service": "s3",
+      "tags": {}
+    },
+    "arn:aws:iam::339772066182:role/aws-service-role/ecs.amazonaws.com/AWSServiceRoleForECS": {
+      "resource_name": "AWSServiceRoleForECS",
+      "service": "iam",
+      "tags": {}
+    },
+    "arn:aws:ec2:us-east-1:339772066182:security-group/sg-0a87e798b5a52ef89": {
+      "resource_name": "sg-0a87e798b5a52ef89",
+      "service": "ec2",
+      "tags": {}
+    },
+    "arn:aws:ec2:us-east-1:339772066182:security-group-rule/sgr-09ac8b6c4d31b3960": {
+      "resource_name": "sgr-09ac8b6c4d31b3960",
+      "service": "ec2",
+      "tags": {}
+    },
+    "arn:aws:ec2:us-east-1:339772066182:security-group-rule/sgr-051e340b427fddec4": {
+      "resource_name": "sgr-051e340b427fddec4",
+      "service": "ec2",
+      "tags": {}
+    },
+    "arn:aws:ec2:us-east-1:339772066182:security-group-rule/sgr-01bb7e91dfaae39c5": {
+      "resource_name": "sgr-01bb7e91dfaae39c5",
+      "service": "ec2",
+      "tags": {}
+    },
+    "arn:aws:ec2:us-east-1:339772066182:security-group/sg-0b848044802de479a": {
+      "resource_name": "sg-0b848044802de479a",
+      "service": "ec2",
+      "tags": {}
+    },
+    "arn:aws:ec2:us-east-1:339772066182:key-pair/key-00cfb61f0d813e938": {
+      "resource_name": "key-00cfb61f0d813e938",
+      "service": "ec2",
+      "tags": {}
+    },
+    "arn:aws:iam::339772066182:policy/service-role/AWSLambdaBasicExecutionRole-d53d4aff-8cfd-458b-b19a-c8fee07a7503": {
+      "resource_name": "AWSLambdaBasicExecutionRole-d53d4aff-8cfd-458b-b19a-c8fee07a7503",
+      "service": "iam",
+      "tags": {}
+    },
+    "arn:aws:sns:us-east-1:339772066182:lsm": {
+      "resource_name": "lsm",
+      "service": "sns",
+      "tags": {}
+    },
+    "arn:aws:ec2:us-east-1:339772066182:key-pair/key-011b9b2f6a52cb588": {
+      "resource_name": "key-011b9b2f6a52cb588",
+      "service": "ec2",
+      "tags": {}
+    },
+    "arn:aws:ec2:us-east-1:339772066182:instance/i-020c5583fbfe0cfc7": {
+      "resource_name": "i-020c5583fbfe0cfc7",
+      "service": "ec2",
+      "tags": {}
+    },
+    "arn:aws:iam::339772066182:policy/kishore-XopsMemberAccountPolicy-oKRxJNU8XWNT": {
+      "resource_name": "kishore-XopsMemberAccountPolicy-oKRxJNU8XWNT",
+      "service": "iam",
+      "tags": {}
+    },
+    "arn:aws:elasticloadbalancing:us-east-1:339772066182:targetgroup/varma-09/6468a4e6e593e892": {
+      "resource_name": "6468a4e6e593e892",
+      "service": "elasticloadbalancing",
+      "tags": {}
+    },
+    "arn:aws:ec2:us-east-1:339772066182:subnet/subnet-0b06d1b95827ef009": {
+      "resource_name": "project-subnet-public1-us-east-1a",
+      "service": "ec2",
+      "tags": {
+        "Name": "project-subnet-public1-us-east-1a"
+      },
+      "region": "us-east-1"
+    },
+    "arn:aws:ec2:us-east-1:339772066182:security-group-rule/sgr-0f7fbb086aef4b7f1": {
+      "resource_name": "sgr-0f7fbb086aef4b7f1",
+      "service": "ec2",
+      "tags": {}
+    },
+    "arn:aws:iam::339772066182:role/aws-service-role/elasticache.amazonaws.com/AWSServiceRoleForElastiCache": {
+      "resource_name": "AWSServiceRoleForElastiCache",
+      "service": "iam",
+      "tags": {}
+    },
+    "arn:aws:cloudtrail:us-east-1:339772066182:trail/management-events": {
+      "resource_name": "management-events",
+      "service": "cloudtrail",
+      "tags": {}
+    },
+    "arn:aws:ec2:us-east-1:339772066182:dhcp-options/dopt-092a0cda5eee0d625": {
+      "resource_name": "dopt-092a0cda5eee0d625",
+      "service": "ec2",
+      "tags": {}
+    },
+    "arn:aws:iam::339772066182:policy/kishore1-XopsMemberAccountPolicy-XK2Dysp1Mb3s": {
+      "resource_name": "kishore1-XopsMemberAccountPolicy-XK2Dysp1Mb3s",
+      "service": "iam",
+      "tags": {}
+    },
+    "arn:aws:iam::339772066182:role/service-role/AccessAnalyzerMonitorServiceRole_YYVI0F0LX0": {
+      "resource_name": "AccessAnalyzerMonitorServiceRole_YYVI0F0LX0",
+      "service": "iam",
+      "tags": {}
+    },
+    "arn:aws:s3:::s3-event-log-test-123456": {
+      "resource_name": "s3-event-log-test-123456",
+      "service": "s3",
+      "tags": {}
+    },
+    "arn:aws:ec2:us-east-1:339772066182:instance/i-031994ef4de0261b5": {
+      "resource_name": "nginx",
+      "service": "ec2",
+      "tags": {
+        "ComplianceControl": "CIS-EC2-SSM-Managed",
+        "ComplianceRemediation": "SSM-Management-Required",
+        "Name": "nginx"
+      },
+      "region": "us-east-1"
+    },
+    "arn:aws:ec2:us-east-1:339772066182:key-pair/key-08674ff92547294bc": {
+      "resource_name": "key-08674ff92547294bc",
+      "service": "ec2",
+      "tags": {}
+    },
+    "arn:aws:cloudwatch:us-east-1:339772066182:alarm:alert": {
+      "resource_name": "alert",
+      "service": "cloudwatch",
+      "tags": {}
+    },
+    "arn:aws:cloudformation:us-east-1:339772066182:stack/vineeth/85b18e90-d4c4-11f0-97c4-0affdacf1127": {
+      "resource_name": "85b18e90-d4c4-11f0-97c4-0affdacf1127",
+      "service": "cloudformation",
+      "tags": {}
+    },
+    "arn:aws:s3:::todaybucjk": {
+      "resource_name": "todaybucjk",
+      "service": "s3",
+      "tags": {}
+    },
+    "arn:aws:ec2:us-east-1:339772066182:instance/i-0e722dac0e08a8075": {
+      "resource_name": "siva",
+      "service": "ec2",
+      "tags": {
+        "kishore": "prod",
+        "Name": "siva"
+      },
+      "region": "us-east-1"
+    },
+    "arn:aws:events:us-east-1:339772066182:rule/custodian-cis-s3-block-public-access-event": {
+      "resource_name": "custodian-cis-s3-block-public-access-event",
+      "service": "events",
+      "tags": {}
+    },
+    "arn:aws:ec2:us-east-1:339772066182:security-group/sg-0c72c4dbdfa37a41a": {
+      "resource_name": "sg-0c72c4dbdfa37a41a",
+      "service": "ec2",
+      "tags": {}
+    },
+    "arn:aws:ec2:us-east-1:339772066182:security-group-rule/sgr-07e2f50cd1b107304": {
+      "resource_name": "sgr-07e2f50cd1b107304",
+      "service": "ec2",
+      "tags": {}
+    },
+    "arn:aws:cloudformation:us-east-1:339772066182:stack/Infra-ECS-Cluster-cluster-01-d136b998/a4118310-c8f1-11f0-acbf-0affdf567dad": {
+      "resource_name": "a4118310-c8f1-11f0-acbf-0affdf567dad",
+      "service": "cloudformation",
+      "tags": {}
+    },
+    "arn:aws:ec2:us-east-1:339772066182:security-group-rule/sgr-0da8a344e560e1057": {
+      "resource_name": "sgr-0da8a344e560e1057",
+      "service": "ec2",
+      "tags": {}
+    },
+    "arn:aws:ec2:us-east-1:339772066182:security-group-rule/sgr-0d6df0e7b8978c7b0": {
+      "resource_name": "sgr-0d6df0e7b8978c7b0",
+      "service": "ec2",
+      "tags": {}
+    },
+    "arn:aws:ec2:us-east-1:339772066182:route-table/rtb-045f265b6eb158646": {
+      "resource_name": "project-rtb-private2-us-east-1b",
+      "service": "ec2",
+      "tags": {
+        "Name": "project-rtb-private2-us-east-1b"
+      },
+      "region": "us-east-1"
+    },
+    "arn:aws:resource-explorer-2:us-east-1:339772066182:view/us-east-1/2364e089-f75b-4889-bb49-decc71a35299": {
+      "resource_name": "2364e089-f75b-4889-bb49-decc71a35299",
+      "service": "resource-explorer-2",
+      "tags": {}
+    },
+    "arn:aws:s3:::suusuussdd": {
+      "resource_name": "suusuussdd",
+      "service": "s3",
+      "tags": {}
+    },
+    "arn:aws:ec2:us-east-1:339772066182:security-group-rule/sgr-07ca1bb420fc29663": {
+      "resource_name": "sgr-07ca1bb420fc29663",
+      "service": "ec2",
+      "tags": {}
+    },
+    "arn:aws:ec2:us-east-1:339772066182:security-group-rule/sgr-01e88609c6a1680b5": {
+      "resource_name": "sgr-01e88609c6a1680b5",
+      "service": "ec2",
+      "tags": {}
+    },
+    "arn:aws:ec2:us-east-1:339772066182:route-table/rtb-0d092e144851ba245": {
+      "resource_name": "rtb-0d092e144851ba245",
+      "service": "ec2",
+      "tags": {}
+    },
+    "arn:aws:ecr-public::339772066182:repository/shiva": {
+      "resource_name": "shiva",
+      "service": "ecr-public",
+      "tags": {}
+    },
+    "arn:aws:ec2:us-east-1:339772066182:security-group/sg-0a3125fed87d04d25": {
+      "resource_name": "sg-0a3125fed87d04d25",
+      "service": "ec2",
+      "tags": {}
+    },
+    "arn:aws:ec2:us-east-1:339772066182:subnet/subnet-01a496febbda62090": {
+      "resource_name": "project-subnet-private1-us-east-1a",
+      "service": "ec2",
+      "tags": {
+        "Name": "project-subnet-private1-us-east-1a"
+      },
+      "region": "us-east-1"
+    },
+    "arn:aws:ec2:us-east-1:339772066182:security-group-rule/sgr-0f3a5428a52c30f1e": {
+      "resource_name": "sgr-0f3a5428a52c30f1e",
+      "service": "ec2",
+      "tags": {}
+    },
+    "arn:aws:ec2:us-east-1:339772066182:route-table/rtb-0dd61f1464e1f6e60": {
+      "resource_name": "project-rtb-public",
+      "service": "ec2",
+      "tags": {
+        "Name": "project-rtb-public"
+      },
+      "region": "us-east-1"
+    },
+    "arn:aws:iam::339772066182:role/custodian-s3-event-role": {
+      "resource_name": "custodian-s3-event-role",
+      "service": "iam",
+      "tags": {}
+    },
+    "arn:aws:iam::339772066182:policy/testing-XopsOrgManagementPolicy-XM4zQ3S0P0aj": {
+      "resource_name": "testing-XopsOrgManagementPolicy-XM4zQ3S0P0aj",
+      "service": "iam",
+      "tags": {}
+    },
+    "arn:aws:elasticloadbalancing:us-east-1:339772066182:targetgroup/test/302faeade53820c3": {
+      "resource_name": "302faeade53820c3",
+      "service": "elasticloadbalancing",
+      "tags": {}
+    },
+    "arn:aws:cloudformation:us-east-1:339772066182:stack/kishore1/fba08d70-d4f3-11f0-bd50-0e0f216d258b": {
+      "resource_name": "fba08d70-d4f3-11f0-bd50-0e0f216d258b",
+      "service": "cloudformation",
+      "tags": {}
+    },
+    "arn:aws:athena:us-east-1:339772066182:workgroup/primary": {
+      "resource_name": "primary",
+      "service": "athena",
+      "tags": {}
+    },
+    "arn:aws:cloudformation:us-east-1:339772066182:stack/shiva/1afa1fd0-defc-11f0-acdd-12e4f48541e1": {
+      "resource_name": "1afa1fd0-defc-11f0-acdd-12e4f48541e1",
+      "service": "cloudformation",
+      "tags": {}
+    },
+    "arn:aws:ec2:us-east-1:339772066182:security-group/sg-0bce167bdebb38cc9": {
+      "resource_name": "sg-0bce167bdebb38cc9",
+      "service": "ec2",
+      "tags": {}
+    },
+    "arn:aws:ec2:us-east-1:339772066182:vpc/vpc-0272c78dce90ab20d": {
+      "resource_name": "project-vpc",
+      "service": "ec2",
+      "tags": {
+        "Name": "project-vpc"
+      },
+      "region": "us-east-1"
+    },
+    "arn:aws:ec2:us-east-1:339772066182:route-table/rtb-0e4b1a4714e7ed300": {
+      "resource_name": "project-rtb-private1-us-east-1a",
+      "service": "ec2",
+      "tags": {
+        "Name": "project-rtb-private1-us-east-1a"
+      },
+      "region": "us-east-1"
+    },
+    "arn:aws:athena:us-east-1:339772066182:datacatalog/AwsDataCatalog": {
+      "resource_name": "AwsDataCatalog",
+      "service": "athena",
+      "tags": {}
+    },
+    "arn:aws:ecs:us-east-1:339772066182:cluster/cluster-01": {
+      "resource_name": "cluster-01",
+      "service": "ecs",
+      "tags": {
+        "aws:cloudformation:stack-name": "Infra-ECS-Cluster-cluster-01-d136b998",
+        "aws:cloudformation:stack-id": "arn:aws:cloudformation:us-east-1:339772066182:stack/Infra-ECS-Cluster-cluster-01-d136b998/a4118310-c8f1-11f0-acbf-0affdf567dad",
+        "aws:cloudformation:logical-id": "ECSCluster"
+      },
+      "region": "us-east-1"
+    },
+    "arn:aws:iam::339772066182:role/kishore1-XopsRole-ALYc2ClzCK0C": {
+      "resource_name": "kishore1-XopsRole-ALYc2ClzCK0C",
+      "service": "iam",
+      "tags": {}
+    },
+    "arn:aws:iam::339772066182:user/siva": {
+      "resource_name": "siva",
+      "service": "iam",
+      "tags": {}
+    },
+    "arn:aws:ec2:us-east-1:339772066182:internet-gateway/igw-078392837251fdc15": {
+      "resource_name": "project-igw",
+      "service": "ec2",
+      "tags": {
+        "Name": "project-igw"
+      },
+      "region": "us-east-1"
+    },
+    "arn:aws:rds:us-east-1:339772066182:pg:default.mysql8.0": {
+      "resource_name": "default.mysql8.0",
+      "service": "rds",
+      "tags": {}
+    },
+    "arn:aws:ec2:us-east-1:339772066182:network-interface/eni-015eef0f02b9deece": {
+      "resource_name": "eni-015eef0f02b9deece",
+      "service": "ec2",
+      "tags": {}
+    },
+    "arn:aws:ec2:us-east-1:339772066182:subnet/subnet-0d0ea5201d4e2b787": {
+      "resource_name": "project-subnet-public2-us-east-1b",
+      "service": "ec2",
+      "tags": {
+        "Name": "project-subnet-public2-us-east-1b"
+      },
+      "region": "us-east-1"
+    },
+    "arn:aws:ec2:us-east-1:339772066182:instance/i-0c122ccdbde3ec663": {
+      "resource_name": "i-0c122ccdbde3ec663",
+      "service": "ec2",
+      "tags": {
+        "nvm": "prod",
+        "siva": "dev"
+      },
+      "region": "us-east-1"
+    },
+    "arn:aws:ec2:us-east-1:339772066182:security-group-rule/sgr-0c88920cf92810429": {
+      "resource_name": "sgr-0c88920cf92810429",
+      "service": "ec2",
+      "tags": {}
+    },
+    "arn:aws:rds:us-east-1:339772066182:auto-backup:ab-thhwiusain2uekl3no3vghrzzjlkwnqsam3dou2pontybgtsin52lscl7yq2vopl": {
+      "resource_name": "ab-thhwiusain2uekl3no3vghrzzjlkwnqsam3dou2pontybgtsin52lscl7yq2vopl",
+      "service": "rds",
+      "tags": {}
+    },
+    "arn:aws:iam::339772066182:policy/service-role/AccessAnalyzerMonitorServicePolicy_BFIK2DWJL5": {
+      "resource_name": "AccessAnalyzerMonitorServicePolicy_BFIK2DWJL5",
+      "service": "iam",
+      "tags": {}
+    },
+    "arn:aws:ec2:us-east-1:339772066182:network-interface/eni-01bd30b2877f4ddd8": {
+      "resource_name": "eni-01bd30b2877f4ddd8",
+      "service": "ec2",
+      "tags": {}
+    },
+    "arn:aws:iam::339772066182:user/bhupathi": {
+      "resource_name": "bhupathi",
+      "service": "iam",
+      "tags": {}
+    },
+    "arn:aws:logs:us-east-1:339772066182:log-group:aws-cloudtrail-logs-339772066182-eb3a17d0": {
+      "resource_name": "aws-cloudtrail-logs-339772066182-eb3a17d0",
+      "service": "logs",
+      "tags": {}
+    },
+    "arn:aws:iam::339772066182:policy/s3": {
+      "resource_name": "s3",
+      "service": "iam",
+      "tags": {}
+    },
+    "arn:aws:ec2:us-east-1:339772066182:volume/vol-0794c16077723b94f": {
+      "resource_name": "vol-0794c16077723b94f",
+      "service": "ec2",
+      "tags": {}
+    },
+    "arn:aws:ecr:us-east-1:339772066182:repository/ecr-01": {
+      "resource_name": "ecr-01",
+      "service": "ecr",
+      "tags": {}
+    },
+    "arn:aws:events:us-east-1:339772066182:event-bus/default": {
+      "resource_name": "default",
+      "service": "events",
+      "tags": {}
+    },
+    "arn:aws:ec2:us-east-1:339772066182:network-acl/acl-055f260b091b53264": {
+      "resource_name": "acl-055f260b091b53264",
+      "service": "ec2",
+      "tags": {}
+    },
+    "arn:aws:elasticloadbalancing:us-east-1:339772066182:targetgroup/varma-01/eaceecbdeaefabb7": {
+      "resource_name": "eaceecbdeaefabb7",
+      "service": "elasticloadbalancing",
+      "tags": {}
+    },
+    "arn:aws:logs:us-east-1:339772066182:log-group:valkey-test": {
+      "resource_name": "valkey-test",
+      "service": "logs",
+      "tags": {}
+    },
+    "arn:aws:ec2:us-east-1:339772066182:security-group-rule/sgr-049bfdc1cd3e6a006": {
+      "resource_name": "sgr-049bfdc1cd3e6a006",
+      "service": "ec2",
+      "tags": {}
+    },
+    "arn:aws:rds:us-east-1:339772066182:subgrp:default-vpc-0272c78dce90ab20d": {
+      "resource_name": "default-vpc-0272c78dce90ab20d",
+      "service": "rds",
+      "tags": {}
+    },
+    "arn:aws:iam::339772066182:policy/service-role/Cloudtrail-CW-access-policy-management-events-30641c4e-2cd9-4982-bff8-db8bafdbe66a": {
+      "resource_name": "Cloudtrail-CW-access-policy-management-events-30641c4e-2cd9-4982-bff8-db8bafdbe66a",
+      "service": "iam",
+      "tags": {}
+    }
+  }
+}

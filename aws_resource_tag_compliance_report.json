@@ -1,0 +1,251 @@
+{
+  "generated_at": "2025-12-24T11:10:05.878509+00:00",
+  "required_tags": [
+    "Name",
+    "Environment",
+    "Owner",
+    "Project"
+  ],
+  "summary": {
+    "total_resources": 19,
+    "compliant": 0,
+    "non_compliant": 19
+  },
+  "resources": [
+    {
+      "resource_arn": "arn:aws:cloudwatch:us-east-1:339772066182:alarm:alert",
+      "tags": {},
+      "missing_tags": [
+        "Name",
+        "Environment",
+        "Owner",
+        "Project"
+      ],
+      "compliant": false
+    },
+    {
+      "resource_arn": "arn:aws:ec2:us-east-1:339772066182:instance/i-076608e8d16844302",
+      "tags": {
+        "Name": "BE"
+      },
+      "missing_tags": [
+        "Environment",
+        "Owner",
+        "Project"
+      ],
+      "compliant": false
+    },
+    {
+      "resource_arn": "arn:aws:ec2:us-east-1:339772066182:internet-gateway/igw-078392837251fdc15",
+      "tags": {
+        "Name": "project-igw"
+      },
+      "missing_tags": [
+        "Environment",
+        "Owner",
+        "Project"
+      ],
+      "compliant": false
+    },
+    {
+      "resource_arn": "arn:aws:ec2:us-east-1:339772066182:subnet/subnet-029f2eeb40b2eced4",
+      "tags": {
+        "Name": "project-subnet-private2-us-east-1b"
+      },
+      "missing_tags": [
+        "Environment",
+        "Owner",
+        "Project"
+      ],
+      "compliant": false
+    },
+    {
+      "resource_arn": "arn:aws:events:us-east-1:339772066182:rule/custodian-cis-s3-block-public-access-event",
+      "tags": {},
+      "missing_tags": [
+        "Name",
+        "Environment",
+        "Owner",
+        "Project"
+      ],
+      "compliant": false
+    },
+    {
+      "resource_arn": "arn:aws:rds:us-east-1:339772066182:db:database-1",
+      "tags": {
+        "456": "dev"
+      },
+      "missing_tags": [
+        "Name",
+        "Environment",
+        "Owner",
+        "Project"
+      ],
+      "compliant": false
+    },
+    {
+      "resource_arn": "arn:aws:ec2:us-east-1:339772066182:instance/i-020c5583fbfe0cfc7",
+      "tags": {},
+      "missing_tags": [
+        "Name",
+        "Environment",
+        "Owner",
+        "Project"
+      ],
+      "compliant": false
+    },
+    {
+      "resource_arn": "arn:aws:ec2:us-east-1:339772066182:instance/i-0c122ccdbde3ec663",
+      "tags": {
+        "nvm": "prod",
+        "siva": "dev"
+      },
+      "missing_tags": [
+        "Name",
+        "Environment",
+        "Owner",
+        "Project"
+      ],
+      "compliant": false
+    },
+    {
+      "resource_arn": "arn:aws:ec2:us-east-1:339772066182:route-table/rtb-045f265b6eb158646",
+      "tags": {
+        "Name": "project-rtb-private2-us-east-1b"
+      },
+      "missing_tags": [
+        "Environment",
+        "Owner",
+        "Project"
+      ],
+      "compliant": false
+    },
+    {
+      "resource_arn": "arn:aws:ec2:us-east-1:339772066182:route-table/rtb-0e4b1a4714e7ed300",
+      "tags": {
+        "Name": "project-rtb-private1-us-east-1a"
+      },
+      "missing_tags": [
+        "Environment",
+        "Owner",
+        "Project"
+      ],
+      "compliant": false
+    },
+    {
+      "resource_arn": "arn:aws:ecs:us-east-1:339772066182:cluster/cluster-01",
+      "tags": {
+        "aws:cloudformation:stack-name": "Infra-ECS-Cluster-cluster-01-d136b998",
+        "aws:cloudformation:stack-id": "arn:aws:cloudformation:us-east-1:339772066182:stack/Infra-ECS-Cluster-cluster-01-d136b998/a4118310-c8f1-11f0-acbf-0affdf567dad",
+        "aws:cloudformation:logical-id": "ECSCluster"
+      },
+      "missing_tags": [
+        "Name",
+        "Environment",
+        "Owner",
+        "Project"
+      ],
+      "compliant": false
+    },
+    {
+      "resource_arn": "arn:aws:lambda:us-east-1:339772066182:function:custodian-cis-s3-block-public-access-event",
+      "tags": {
+        "custodian-info": "mode=cloudtrail:version=0.9.48"
+      },
+      "missing_tags": [
+        "Name",
+        "Environment",
+        "Owner",
+        "Project"
+      ],
+      "compliant": false
+    },
+    {
+      "resource_arn": "arn:aws:ec2:us-east-1:339772066182:instance/i-031994ef4de0261b5",
+      "tags": {
+        "ComplianceControl": "CIS-EC2-SSM-Managed",
+        "ComplianceRemediation": "SSM-Management-Required",
+        "Name": "nginx"
+      },
+      "missing_tags": [
+        "Environment",
+        "Owner",
+        "Project"
+      ],
+      "compliant": false
+    },
+    {
+      "resource_arn": "arn:aws:ec2:us-east-1:339772066182:instance/i-0e722dac0e08a8075",
+      "tags": {
+        "kishore": "prod",
+        "Name": "siva"
+      },
+      "missing_tags": [
+        "Environment",
+        "Owner",
+        "Project"
+      ],
+      "compliant": false
+    },
+    {
+      "resource_arn": "arn:aws:ec2:us-east-1:339772066182:route-table/rtb-0dd61f1464e1f6e60",
+      "tags": {
+        "Name": "project-rtb-public"
+      },
+      "missing_tags": [
+        "Environment",
+        "Owner",
+        "Project"
+      ],
+      "compliant": false
+    },
+    {
+      "resource_arn": "arn:aws:ec2:us-east-1:339772066182:subnet/subnet-0b06d1b95827ef009",
+      "tags": {
+        "Name": "project-subnet-public1-us-east-1a"
+      },
+      "missing_tags": [
+        "Environment",
+        "Owner",
+        "Project"
+      ],
+      "compliant": false
+    },
+    {
+      "resource_arn": "arn:aws:ec2:us-east-1:339772066182:subnet/subnet-01a496febbda62090",
+      "tags": {
+        "Name": "project-subnet-private1-us-east-1a"
+      },
+      "missing_tags": [
+        "Environment",
+        "Owner",
+        "Project"
+      ],
+      "compliant": false
+    },
+    {
+      "resource_arn": "arn:aws:ec2:us-east-1:339772066182:subnet/subnet-0d0ea5201d4e2b787",
+      "tags": {
+        "Name": "project-subnet-public2-us-east-1b"
+      },
+      "missing_tags": [
+        "Environment",
+        "Owner",
+        "Project"
+      ],
+      "compliant": false
+    },
+    {
+      "resource_arn": "arn:aws:ec2:us-east-1:339772066182:vpc/vpc-0272c78dce90ab20d",
+      "tags": {
+        "Name": "project-vpc"
+      },
+      "missing_tags": [
+        "Environment",
+        "Owner",
+        "Project"
+      ],
+      "compliant": false
+    }
+  ]
+}

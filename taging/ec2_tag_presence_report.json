@@ -1,0 +1,62 @@
+{
+  "generated_at": "2025-12-26T05:34:57.261006+00:00",
+  "service": "EC2",
+  "required_tags": [
+    "Name",
+    "Environment",
+    "Owner",
+    "Project"
+  ],
+  "results": [
+    {
+      "instance_id": "i-0c122ccdbde3ec663",
+      "tag_status": {
+        "Name": "MISSING",
+        "Environment": "MISSING",
+        "Owner": "MISSING",
+        "Project": "MISSING"
+      },
+      "compliant": false
+    },
+    {
+      "instance_id": "i-0e722dac0e08a8075",
+      "tag_status": {
+        "Name": "PRESENT",
+        "Environment": "MISSING",
+        "Owner": "MISSING",
+        "Project": "MISSING"
+      },
+      "compliant": false
+    },
+    {
+      "instance_id": "i-031994ef4de0261b5",
+      "tag_status": {
+        "Name": "PRESENT",
+        "Environment": "MISSING",
+        "Owner": "MISSING",
+        "Project": "MISSING"
+      },
+      "compliant": false
+    },
+    {
+      "instance_id": "i-020c5583fbfe0cfc7",
+      "tag_status": {
+        "Name": "MISSING",
+        "Environment": "MISSING",
+        "Owner": "MISSING",
+        "Project": "MISSING"
+      },
+      "compliant": false
+    },
+    {
+      "instance_id": "i-076608e8d16844302",
+      "tag_status": {
+        "Name": "PRESENT",
+        "Environment": "MISSING",
+        "Owner": "MISSING",
+        "Project": "MISSING"
+      },
+      "compliant": false
+    }
+  ]
+}

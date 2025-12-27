@@ -1,0 +1,33 @@
+{
+  "generated_at": "2025-12-26T04:29:42.634125+00:00",
+  "policy": {
+    "should_have_tags_services": [
+      "dynamodb",
+      "ebs",
+      "ec2",
+      "ecs",
+      "efs",
+      "eip",
+      "eks",
+      "elasticloadbalancing",
+      "fsx",
+      "lambda",
+      "natgateway",
+      "opensearch",
+      "rds",
+      "redshift",
+      "s3",
+      "subnet",
+      "vpc"
+    ],
+    "should_not_have_tags_services": [
+      "events",
+      "logs"
+    ]
+  },
+  "counts": {
+    "should_have_tags": 269,
+    "should_not_have_tags": 13,
+    "unknown": 58
+  }
+}

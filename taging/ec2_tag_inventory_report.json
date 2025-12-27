@@ -1,0 +1,46 @@
+{
+  "generated_at": "2025-12-26T05:35:01.762881+00:00",
+  "service": "EC2",
+  "results": {
+    "untagged_instances": [
+      {
+        "instance_id": "i-020c5583fbfe0cfc7",
+        "state": "stopped"
+      }
+    ],
+    "tagged_instances": [
+      {
+        "instance_id": "i-0c122ccdbde3ec663",
+        "state": "running",
+        "tags": {
+          "nvm": "prod",
+          "siva": "dev"
+        }
+      },
+      {
+        "instance_id": "i-0e722dac0e08a8075",
+        "state": "running",
+        "tags": {
+          "Name": "siva",
+          "kishore": "prod"
+        }
+      },
+      {
+        "instance_id": "i-031994ef4de0261b5",
+        "state": "stopped",
+        "tags": {
+          "ComplianceControl": "CIS-EC2-SSM-Managed",
+          "Name": "nginx",
+          "ComplianceRemediation": "SSM-Management-Required"
+        }
+      },
+      {
+        "instance_id": "i-076608e8d16844302",
+        "state": "stopped",
+        "tags": {
+          "Name": "BE"
+        }
+      }
+    ]
+  }
+}
